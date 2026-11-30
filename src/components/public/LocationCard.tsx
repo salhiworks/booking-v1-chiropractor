@@ -12,7 +12,7 @@ export function LocationCard() {
   const loading = setup === 'loading'
 
   return (
-    <section id="location" aria-labelledby="location-title" className="scroll-mt-24 lg:sticky lg:top-24">
+    <section id="location" aria-label="Hours and location" className="scroll-mt-24 lg:sticky lg:top-24">
       <div className="rounded-[28px] bg-band p-6 sm:p-8">
         <h2 id="location-title" className="text-[24px] font-bold">
           Address, phone and hours

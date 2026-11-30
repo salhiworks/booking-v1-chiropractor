@@ -25,16 +25,16 @@ export function Hero() {
             width={1600}
             height={900}
             fetchPriority="high"
-            className="aspect-[5/4] w-full object-cover object-[70%_center] sm:aspect-[16/9] lg:aspect-auto lg:h-[620px]"
+            className="aspect-[5/4] w-full object-cover object-[70%_center] sm:aspect-[16/9] lg:aspect-auto lg:h-[700px] lg:object-[100%_center]"
           />
         </figure>
 
-        <div className="relative -mt-12 w-[94%] rounded-tr-[28px] bg-page pr-5 pt-7 sm:-mt-24 sm:w-[78%] sm:rounded-tr-[36px] sm:pr-10 sm:pt-10 lg:absolute lg:bottom-20 lg:left-8 lg:mt-0 lg:w-[600px] lg:pb-0 xl:w-[640px]">
+        <div className="relative -mt-12 w-[94%] rounded-tr-[28px] bg-page pr-5 pt-7 sm:-mt-24 sm:w-[78%] sm:rounded-tr-[36px] sm:pr-10 sm:pt-10 lg:absolute lg:bottom-20 lg:left-8 lg:mt-0 lg:w-[540px] lg:pb-0 xl:w-[560px]">
           <p className="flex min-h-[26px] items-center gap-2.5 text-[17px] font-semibold text-primary">
             <span className="h-2 w-2 shrink-0 rounded-full bg-accent" aria-hidden="true" />
             <span className="truncate">{name || (setup === 'loading' ? '' : 'Chiropractic care')}</span>
           </p>
-          <h1 id="hero-title" className="mt-3 text-[38px] font-bold leading-[1.06] tracking-[-0.025em] sm:text-[50px] lg:text-[56px]">
+          <h1 id="hero-title" className="mt-3 text-[38px] font-bold leading-[1.06] tracking-[-0.025em] sm:text-[50px] lg:text-[52px]">
             Chiropractic care that starts with a conversation.
           </h1>
           <p className="mt-5 max-w-[34rem] text-[18px] leading-relaxed text-ink-muted">
