@@ -115,7 +115,7 @@ export function LocationCard() {
         {phone && (
           <p className="mt-6 border-t border-sage-line pt-5 text-[15px] leading-relaxed text-ink-muted">
             Prefer to talk it through? Call{' '}
-            <a href={telHref(phone)} className="tnum font-semibold text-primary hover:underline">
+            <a href={telHref(phone)} className="tnum whitespace-nowrap font-semibold text-primary hover:underline">
               {phone}
             </a>{' '}
             during opening hours.

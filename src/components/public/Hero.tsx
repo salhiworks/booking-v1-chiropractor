@@ -16,16 +16,16 @@ export function Hero() {
   return (
     <section id="top" aria-labelledby="hero-title" className="scroll-mt-28">
       <div className="wrap relative pb-14 pt-3 sm:pt-5 lg:pb-20">
-        <figure className="overflow-hidden rounded-[28px] bg-band sm:rounded-[36px]">
+        <figure className="overflow-hidden rounded-[28px] bg-band sm:rounded-[36px] lg:ml-[36%]">
           <img
             src={images.hero.src}
             srcSet={images.hero.srcSet}
-            sizes="(min-width: 1216px) 1216px, 100vw"
+            sizes="(min-width: 1024px) 64vw, 100vw"
             alt={images.hero.alt}
             width={1600}
             height={900}
             fetchPriority="high"
-            className="aspect-[5/4] w-full object-cover object-[70%_center] sm:aspect-[16/9] lg:aspect-auto lg:h-[700px] lg:object-[100%_center]"
+            className="aspect-[5/4] w-full object-cover object-[70%_center] sm:aspect-[16/9] lg:aspect-auto lg:h-[680px] lg:object-[72%_center]"
           />
         </figure>
 
