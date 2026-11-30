@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display font-semibold text-ink;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+  }
+  /* One clear focus style everywhere: never removed without a replacement. */
+  :focus-visible {
+    outline: 3px solid #1F3F8F;
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  .on-dark :focus-visible {
+    outline-color: #F4E7DB;
+  }
+  ::selection {
+    background: #E4E9F4;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-site px-4 sm:px-6 lg:px-8;
+  }
+  .eyebrow {
+    @apply font-display text-[14px] font-semibold text-primary;
+  }
+  /* Figtree's zero is open and unslashed: visit lengths and prices stay in Figtree, with tabular figures. */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum' 1;
+  }
+
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-5 font-display text-[15px] font-semibold transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply btn bg-primary text-white hover:bg-primary-dark;
+  }
+  .btn-secondary {
+    @apply btn border border-line bg-white text-ink hover:border-primary hover:text-primary;
+  }
+  .btn-quiet {
+    @apply btn px-3 text-primary hover:bg-primary-tint;
+  }
+  .btn-danger {
+    @apply btn bg-danger text-white hover:bg-[#8a1f1f];
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-[15px] font-semibold text-ink;
+  }
+  .field-hint {
+    @apply mt-1.5 text-[14px] leading-snug text-ink-muted;
+  }
+  .field-error {
+    @apply mt-1.5 text-[14px] font-semibold leading-snug text-danger;
+  }
+  .input {
+    @apply block min-h-[44px] w-full rounded-xl border border-[#AEB6AD] bg-white px-3.5 py-2.5 text-[16px] text-ink placeholder:text-ink-soft transition-colors focus:border-primary focus-visible:outline-offset-0;
+  }
+  .input[aria-invalid='true'] {
+    @apply border-danger;
+  }
+
+  .panel {
+    @apply rounded-2xl border border-line bg-white;
+  }
+  .skeleton {
+    @apply animate-pulse rounded-lg bg-[#E3E6E0];
+  }
+}
