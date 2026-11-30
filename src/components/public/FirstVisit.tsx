@@ -37,7 +37,7 @@ export function FirstVisit() {
     },
     {
       title: 'Discuss your options',
-      body: 'You hear, in plain words, what care could involve, how many visits might make sense and what each one costs. Nothing starts until you’re comfortable.',
+      body: 'You talk through, in plain words, what care could involve and what each visit costs, then decide what feels right for you.',
     },
     {
       title: 'Follow-up visits, if you choose',

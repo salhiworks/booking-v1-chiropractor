@@ -208,7 +208,7 @@ export function Booking() {
             Book your appointment
           </h2>
           <p className="mt-4 text-[17px] text-ink-muted">
-            Three short steps, about two minutes. Your request stays pending until the practice confirms it.
+            Three short steps. Your request stays pending until the practice confirms it.
           </p>
         </div>
 
